@@ -11,7 +11,7 @@ Return the total units of water the row holds
 height = [0, 3, 1, 0, 2, 5, 1, 2] # ---> 7
 
 def trap(height):
-    left, right = 0, len(height) - 1
+    left, right = 0, len(height) - 1  
     left_max = right_max = 0
     water = 0
 
