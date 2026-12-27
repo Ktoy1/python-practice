@@ -6,23 +6,6 @@ then all the 1s, then all the 2s, and return it.
 Solve it without a library sort function.
 """
 nums = [2, 1, 0, 2, 0, 1, 1] # ---> [0, 0, 1, 1, 1, 2, 2]
-def sortColors(nums):
-    result = []
-    zeros = []
-    ones = []
-    dobles = []
-    for i in range(len(nums)):
-        if nums[i] == 0:
-            zeros.append(nums[i])
-        elif nums[i] == 1:
-            ones.append(nums[i])
-        else:
-            dobles.append(nums[i])
-    result.extend(zeros)
-    result.extend(ones)
-    result.extend(dobles)   
-    print(result)
-sortColors(nums)
 
 def sortColors(nums):
     zeros = ones = twos = 0
@@ -38,6 +21,3 @@ def sortColors(nums):
     nums[zeros:zeros + ones] = [1] * ones
     nums[zeros + ones:] = [2] * twos
     return nums
-
-
-
